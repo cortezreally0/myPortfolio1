@@ -1,0 +1,284 @@
+
+body {
+  margin: 0;
+  font-family: Nunito, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, 
+  Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+  font-size:  1rem;
+  font-weight: 400;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+footer{
+background-color: #a0712cd0;
+background: linear-gradient(to top, rgba(90, 64, 17, 0.911) 0%, rgba(255, 211, 130, 0.651) 0%, #8f6527 100%);
+-webkit-text-fill-color: rgb(114, 82, 22);
+}
+.footer {
+  padding: 3rem 0;
+}
+.navbar-brand {
+  color:rgb(247, 225, 167);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.navbar-brand:hover, .navbar-brand:focus {
+  color: wheat;
+}
+.nav-link {
+  display: block;
+  color: rgba(228, 241, 245, 0.863);
+  text-decoration: none;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+.nav-link:hover, .nav-link:focus {
+  color: wheat;
+}
+.navbar-nav .nav-item:hover {
+  color: fade(#fff, 80%);
+  outline: none;
+  background-color: transparent;
+}
+.navbar-toggler{
+  color: azure;
+}
+.masthead {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 35rem;
+  padding: 15rem 0;
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0.459) 35%, #a0712cd0 100%), url("../img/masthead.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.masthead h1, .masthead .h1 {
+  font-family: "Varela Round", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 2.5rem;
+  line-height: 2.5rem;
+  letter-spacing: 0.8rem;
+  background: linear-gradient(rgb(255, 171, 62), rgba(41, 28, 4, 0.753));
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+          background-clip: text;
+}
+.masthead h2, .masthead .h2 {
+  max-width: 20rem;
+  font-size: 1rem;
+  color:rgb(109, 72, 24);
+}
+.masthead .badge{
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #8f6527 60%);
+}
+.masthead .btn {
+  background:#7a5824;
+  color: wheat;
+}
+@media (min-width: 992px) {
+  .masthead {
+    height: 100vh;
+    padding: 10;
+  }
+  .masthead h1, .masthead .h1 {
+    font-size: 6.5rem;
+    line-height: 6.5rem;
+    letter-spacing: 0.8rem;
+  }
+  .masthead h2, .masthead .h2 {
+    max-width: 30rem;
+    font-size: 1.25rem;
+  }
+}
+.hero-section{
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 35rem;
+  padding: 15rem 0;
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0.459) 35%, #a0712cd0 100%), url("../img/herosection.JPG");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.d-flex {
+  display: flex !important;
+}
+.profile {
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #8f6527 60%);
+  position: relative;
+  height: 75vw;
+  width: 75vw;
+  border-radius: 5vw;
+  margin-top: 5vw;
+  max-height: 40rem;
+  max-width: 40rem;
+}
+.profile .profile-img {
+  height: 80vw;
+  max-height: 45rem;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.pl-1{
+  padding-right: 3rem !important;
+  padding-left: 3rem !important;
+}
+.hero-section h1, .hero-section .h1 {
+  max-width: 40rem;
+  font-size: 3rem;
+  color:#3a2908;
+}
+.hero-section h2, .hero-section .h2{
+  max-width: 50rem;
+  font-size: 1.5rem;
+  color: #553d18;
+}
+.hero-section h3, .hero-section .h3{
+  max-width: 50rem;
+  font-size: 1.2rem;
+  color: #3a2908;
+}
+.hero-section .badge{
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #8f6527 60%);
+}
+.hero-section .btn {
+  color: wheat;
+}
+.about-section {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 35rem;
+  padding: 15rem 0;
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0.459) 35%, #a0712cd0 100%), url("../img/aboutsection.JPG");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.about-section p {
+  margin-bottom: 5rem;
+}
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+.about-profile {
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #8f6527 60%);
+  position: relative;
+  height: 50vw;
+  width: 50vw;
+  border-radius: 5vw;
+  margin-top: 5vw;
+  max-height: 15rem;
+  max-width: 15rem;
+}
+.about-profile-img{
+  height: 65vw;
+  max-height: 20rem;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.a-flex {
+  display: flex !important;
+}
+.card{
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #cf9b4c 100%);
+}
+.about-section .btn {
+  background:#7a5824;
+  color: wheat;
+}
+.about-section .header-img{
+  height: 300px;
+}
+.about-section .card img {
+  height: 200px;
+  object-fit: cover;
+}
+.about-section .icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+}
+
+.about-section .icon-grid img {
+  width: 48px;
+  height: 48px;
+}
+.about-section .img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+.about-section .icon-label {
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 0.25rem;
+}
+.project-section {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 35rem;
+  padding: 15rem 0;
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0.459) 35%, #a0712cd0 100%), url("../img/projectsection.JPG");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.project-section p {
+  margin-bottom: 5rem;
+}
+.project-section .carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+}
+.project-section .modal .carousel-inner img{
+  height: 700px;
+}
+.project-section .card{
+  background: linear-gradient(to top, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0) 0%, #dba95d 100%);
+}
+.contact-section {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 35rem;
+  padding: 15rem 0;
+  background: linear-gradient(to bottom, rgba(255, 222, 162, 0) 0%, rgba(250, 220, 164, 0.459) 35%, #a0712cd0 100%), url("../img/masthead.JPG");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+.contact-section .card{
+  background: linear-gradient(to top, rgba(255, 222, 162, 0) 50%, rgba(250, 220, 164, 0) 10%, #dba95d 100%);
+}
+.contact-section .card-title , .contact-section .form-label{
+  color:#3f2d12;
+}
+.contact-section .btn{
+  color: rgb(238, 221, 192);
+  background:rgb(112, 67, 8);
+}
+.contact-section .form-control{
+  background:wheat;
+}
+
